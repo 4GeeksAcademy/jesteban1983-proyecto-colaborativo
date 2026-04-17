@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Moda — Catálogo</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- NAVBAR igual que en home -->
+  <header class="bg-white shadow">
+    <nav class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 bg-black rounded-full"></div>
+        <span class="font-bold text-lg">Moda París</span>
+      </div>
+      <div class="flex-1 max-w-md">
+        <input type="search" placeholder="Buscar productos"
+               class="w-full border rounded-full px-4 py-2 text-sm">
+      </div>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="home.html" class="hover:text-blue-600">Inicio</a>
+        <a href="catalogo.html" class="hover:text-blue-600 font-semibold">Catálogo</a>
+        <a href="carrito.html" class="hover:text-blue-600">Carrito</a>
+        <button class="border rounded-full px-3 py-1 text-sm hover:bg-gray-100">
+          Cuenta
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8">
+
+    <!-- FILTROS -->
+    <section class="mb-6">
+      <h1 class="text-2xl font-bold mb-4">Catálogo</h1>
+      <div class="flex flex-col md:flex-row gap-4">
+        <select class="border rounded px-3 py-2 text-sm">
+          <option>Categoría</option>
+          <option>Calzado</option>
+          <option>Camisas</option>
+          <option>Pantalones</option>
+          <option>Accesorios</option>
+        </select>
+        <select class="border rounded px-3 py-2 text-sm">
+          <option>Talla</option>
+          <option>XS</option>
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- GRID 4x5 (20 productos) -->
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <!-- Repite este bloque 20 veces si quieres, aquí pongo algunos -->
+      <article class="bg-white rounded-lg shadow p-3">
+        <div class="h-32 bg-gray-200 rounded mb-2"></div>
+        <h2 class="text-sm font-semibold">Producto 1</h2>
+        <p class="text-xs text-gray-500">79 €</p>
+        <a href="producto.html" class="text-xs text-blue-600 mt-1 inline-block">Ver detalle</a>
+      </article>
+
+      <article class="bg-white rounded-lg shadow p-3">
+        <div class="h-32 bg-gray-200 rounded mb-2"></div>
+        <h2 class="text-sm font-semibold">Producto 2</h2>
+        <p class="text-xs text-gray-500">89 €</p>
+        <a href="producto.html" class="text-xs text-blue-600 mt-1 inline-block">Ver detalle</a>
+      </article>
+
+      <article class="bg-white rounded-lg shadow p-3">
+        <div class="h-32 bg-gray-200 rounded mb-2"></div>
+        <h2 class="text-sm font-semibold">Producto 3</h2>
+        <p class="text-xs text-gray-500">99 €</p>
+        <a href="producto.html" class="text-xs text-blue-600 mt-1 inline-block">Ver detalle</a>
+      </article>
+
+      <article class="bg-white rounded-lg shadow p-3">
+        <div class="h-32 bg-gray-200 rounded mb-2"></div>
+        <h2 class="text-sm font-semibold">Producto 4</h2>
+        <p class="text-xs text-gray-500">69 €</p>
+        <a href="producto.html" class="text-xs text-blue-600 mt-1 inline-block">Ver detalle</a>
+      </article>
+
+      <!-- Puedes copiar/pegar estos artículos hasta tener 20 -->
+    </section>
+
+  </main>
+
+  <!-- FOOTER igual que en home -->
+  <footer class="bg-gray-900 text-gray-200 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <h3 class="font-semibold mb-2">Categorías</h3>
+        <ul class="space-y-1">
+          <li>Calzado</li>
+          <li>Camisas</li>
+          <li>Pantalones</li>
+          <li>Accesorios</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-2">Legal</h3>
+        <ul class="space-y-1">
+          <li>Términos y condiciones</li>
+          <li>Política de privacidad</li>
+          <li>Sobre la marca</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-2">Contacto</h3>
+        <p>Email: contacto@modaparis.com</p>
+        <p>Tel: +33 123 456 789</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

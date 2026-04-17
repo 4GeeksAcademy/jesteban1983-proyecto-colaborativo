@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Moda — Producto</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- NAVBAR -->
+  <header class="bg-white shadow">
+    <nav class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 bg-black rounded-full"></div>
+        <span class="font-bold text-lg">Moda París</span>
+      </div>
+      <div class="flex-1 max-w-md">
+        <input type="search" placeholder="Buscar productos"
+               class="w-full border rounded-full px-4 py-2 text-sm">
+      </div>
+      <div class="flex items-center gap-4 text-sm">
+        <a href="home.html" class="hover:text-blue-600">Inicio</a>
+        <a href="catalogo.html" class="hover:text-blue-600">Catálogo</a>
+        <a href="carrito.html" class="hover:text-blue-600">Carrito</a>
+        <button class="border rounded-full px-3 py-1 text-sm hover:bg-gray-100">
+          Cuenta
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8">
+
+    <!-- DOS COLUMNAS -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+      <!-- Izquierda: imagen -->
+      <div class="bg-gray-200 rounded-xl h-64 md:h-80"></div>
+
+      <!-- Derecha: info -->
+      <div>
+        <h1 class="text-2xl font-bold mb-2">Abrigo lana París</h1>
+        <p class="text-sm text-gray-500 mb-2">Ref: ABR-12345</p>
+        <p class="text-xl font-semibold mb-4">129 €</p>
+
+        <div class="mb-4">
+          <label class="block text-sm font-semibold mb-1">Talla</label>
+          <select class="border rounded px-3 py-2 text-sm">
+            <option>Selecciona talla</option>
+            <option>XS</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+          </select>
+        </div>
+
+        <div class="mb-4">
+          <label class="block text-sm font-semibold mb-1">Cantidad</label>
+          <input type="number" min="1" value="1"
+                 class="border rounded px-3 py-2 text-sm w-24">
+        </div>
+
+        <button class="bg-black text-white px-6 py-2 rounded text-sm font-semibold">
+          Agregar al carrito
+        </button>
+      </div>
+    </section>
+
+    <!-- DESCRIPCIÓN DETALLADA -->
+    <section class="bg-white rounded-xl shadow p-6">
+      <h2 class="text-lg font-semibold mb-3">Descripción</h2>
+      <p class="text-sm mb-3">
+        <strong>Materiales:</strong> 80% lana, 20% poliéster. Forro interior suave.
+      </p>
+      <p class="text-sm">
+        <strong>Uso recomendado:</strong> ideal para días fríos en ciudad, reuniones formales
+        o salidas nocturnas. Combina perfectamente con pantalones de vestir o vaqueros.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-200 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <h3 class="font-semibold mb-2">Categorías</h3>
+        <ul class="space-y-1">
+          <li>Calzado</li>
+          <li>Camisas</li>
+          <li>Pantalones</li>
+          <li>Accesorios</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-2">Legal</h3>
+        <ul class="space-y-1">
+          <li>Términos y condiciones</li>
+          <li>Política de privacidad</li>
+          <li>Sobre la marca</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-semibold mb-2">Contacto</h3>
+        <p>Email: contacto@modaparis.com</p>
+        <p>Tel: +33 123 456 789</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
